@@ -1,0 +1,36 @@
+.emptyState {
+  display: grid;
+  min-height: 270px;
+  justify-items: center;
+  align-content: center;
+  padding: 25px;
+  border: 1px dashed #cbd7ce;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.emptyState > span {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 14px;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--color-mint);
+  color: var(--color-green);
+  font-size: 0.68rem;
+  font-weight: 900;
+}
+
+.emptyState h2 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.emptyState p {
+  max-width: 390px;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.87rem;
+}

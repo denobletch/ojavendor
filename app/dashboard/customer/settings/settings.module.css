@@ -1,0 +1,760 @@
+.settingsPage {
+  min-height: 100vh;
+  background: #f8f9f5;
+  color: #17352d;
+  font-family: Arial, sans-serif;
+}
+
+.main {
+  margin-left: 250px;
+  min-height: 100vh;
+}
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 250px;
+  right: 0;
+  height: 70px;
+  background: #ffffff;
+  border-bottom: 1px solid #e7e9e4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 36px;
+  box-sizing: border-box;
+  z-index: 50;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #999;
+  font-size: 13px;
+}
+
+.searchIcon {
+  font-size: 19px;
+  line-height: 1;
+  color: #444;
+}
+
+.topbarRight {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.supportLink {
+  color: #17352d;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+.topAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #075646;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.topAvatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.content {
+  padding: 112px 54px 60px;
+  box-sizing: border-box;
+}
+
+.pageHeader {
+  margin-bottom: 32px;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -1.5px;
+  color: #17352d;
+}
+
+.pageHeader p {
+  margin: 8px 0 0;
+  color: #777;
+  font-size: 13px;
+}
+
+/* =========================================================
+   FEEDBACK MESSAGE
+========================================================= */
+
+.successMessage {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  margin-bottom: 18px;
+  padding: 10px 14px;
+  border: 1px solid #cfe0d8;
+  background: #edf6f1;
+  color: #17483d;
+  font-size: 11px;
+}
+
+.successMessage span {
+  font-weight: 800;
+}
+
+/* =========================================================
+   SETTINGS LAYOUT
+========================================================= */
+
+.settingsLayout {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.settingsNav {
+  display: flex;
+  flex-direction: column;
+}
+
+.settingsNavItem {
+  width: 100%;
+  border: 0;
+  border-left: 2px solid transparent;
+  background: transparent;
+  color: #17352d;
+  padding: 13px 14px;
+  text-align: left;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.settingsNavItem:hover {
+  background: #f0f4f1;
+}
+
+.settingsNavItem.active {
+  background: #e8f1ed;
+  border-left-color: #075646;
+  font-weight: 700;
+}
+
+/* =========================================================
+   PANEL
+========================================================= */
+
+.settingsPanel {
+  min-height: 467px;
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.panelHeader h2 {
+  margin: 0;
+  color: #17352d;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.panelHeader p {
+  margin: 7px 0 0;
+  color: #888;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.outlineButton {
+  flex-shrink: 0;
+  border: 1px solid #17483d;
+  background: #ffffff;
+  color: #17483d;
+  padding: 11px 18px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.outlineButton:hover {
+  background: #f2f7f4;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cancelButton {
+  border: 1px solid #bfc9c4;
+  background: #ffffff;
+  color: #17352d;
+  padding: 11px 16px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primaryButton {
+  border: 1px solid #075646;
+  background: #075646;
+  color: #ffffff;
+  padding: 11px 17px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primaryButton:hover {
+  background: #064b3e;
+}
+
+/* =========================================================
+   PROFILE IMAGE
+========================================================= */
+
+.avatarSection {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.avatar {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: #075646;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatarActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.avatarActions span {
+  width: 100%;
+  color: #999;
+  font-size: 9px;
+}
+
+.profileImageInput {
+  display: none;
+}
+
+.changePhotoButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #17483d;
+  background: #ffffff;
+  color: #17483d;
+  padding: 9px 13px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.removePhotoButton {
+  border: 0;
+  background: transparent;
+  color: #9a4b40;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+/* =========================================================
+   PERSONAL INFORMATION
+========================================================= */
+
+.personalFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  margin-bottom: 8px;
+  color: #17352d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.readOnlyField {
+  min-height: 46px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  border: 1px solid #e0e2df;
+  background: #f6f6f4;
+  color: #243a34;
+  padding: 0 13px;
+  font-size: 11px;
+}
+
+.field input {
+  width: 100%;
+  height: 46px;
+  box-sizing: border-box;
+  border: 1px solid #d6dbd7;
+  background: #ffffff;
+  color: #17352d;
+  padding: 0 13px;
+  font-family: inherit;
+  font-size: 11px;
+  outline: none;
+}
+
+.field input:focus {
+  border-color: #075646;
+  box-shadow: 0 0 0 2px rgba(7, 86, 70, 0.08);
+}
+
+/* =========================================================
+   SECURITY
+========================================================= */
+
+.securityFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 16px;
+}
+
+.securityDivider {
+  height: 1px;
+  background: #e1e4e1;
+  margin: 25px 0 0;
+}
+
+.securityOption {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.securityOption strong,
+.notificationRow strong {
+  display: block;
+  color: #17352d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* IMPORTANT:
+   Only target the description text.
+   Do not target the span inside .switch.
+*/
+
+.securityOption > div:first-child > span,
+.notificationRow > div:first-child > span {
+  display: block;
+  margin-top: 5px;
+  color: #888;
+  font-size: 9px;
+}
+
+/* =========================================================
+   SWITCH
+========================================================= */
+
+.switch {
+  position: relative;
+  width: 40px;
+  height: 23px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #d9dddb;
+  flex-shrink: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.switch span {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  padding: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: left 0.15s ease;
+  display: block;
+  box-sizing: border-box;
+}
+
+.switchOn {
+  background: #88a39a;
+}
+
+.switchOn span {
+  left: 20px;
+}
+
+.switch:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+/* =========================================================
+   NOTIFICATIONS
+========================================================= */
+
+.notificationList,
+.privacyList {
+  border-top: 1px solid #e1e4e1;
+}
+
+.notificationRow {
+  min-height: 72px;
+  border-bottom: 1px solid #e1e4e1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Keep toggle on the same right edge */
+.notificationRow > .switch {
+  margin-left: auto;
+}
+
+/* =========================================================
+   PRIVACY
+========================================================= */
+
+.dataLink {
+  margin-top: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #17483d;
+  text-decoration: underline;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================================================
+   DEACTIVATE
+========================================================= */
+
+.deactivateBox {
+  border: 1px solid #e1e2df;
+  background: #fafaf8;
+  padding: 30px;
+  max-width: 650px;
+}
+
+.warningIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f6eee9;
+  color: #9a4b40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.deactivateBox h3 {
+  margin: 0;
+  color: #17352d;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.deactivateBox p {
+  max-width: 560px;
+  margin: 9px 0 20px;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.deactivateButton {
+  border: 1px solid #a34c40;
+  background: #ffffff;
+  color: #9a4b40;
+  padding: 11px 16px;
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.deactivatedMessage {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  border: 1px solid #cfe0d8;
+  background: #edf6f1;
+  padding: 25px;
+}
+
+.deactivatedMessage strong {
+  color: #17483d;
+  font-size: 13px;
+}
+
+.deactivatedMessage span {
+  color: #777;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.successIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #dceee6;
+  color: #075646;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* =========================================================
+   FOCUS STATES
+========================================================= */
+
+.settingsNavItem:focus-visible,
+.outlineButton:focus-visible,
+.cancelButton:focus-visible,
+.primaryButton:focus-visible,
+.switch:focus-visible,
+.changePhotoButton:focus-visible,
+.removePhotoButton:focus-visible,
+.deactivateButton:focus-visible,
+.dataLink:focus-visible {
+  outline: 2px solid #075646;
+  outline-offset: 2px;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .settingsLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .settingsNav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+  }
+
+  .settingsNavItem {
+    border-left: 0;
+  }
+
+  .settingsNavItem.active {
+    border-left: 0;
+    border-bottom: 2px solid #075646;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET & MOBILE
+========================================================= */
+
+@media (max-width: 900px) {
+  .settingsLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .settingsNav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px;
+  }
+
+  .settingsNavItem {
+    border-left: 0;
+  }
+
+  .settingsNavItem.active {
+    border-left: 0;
+    border-bottom: 2px solid #075646;
+  }
+}
+
+@media (max-width: 760px) {
+  .settingsPage {
+    width: 100%;
+    overflow-x: clip;
+  }
+
+  .main {
+    width: 100%;
+    min-width: 0;
+    margin-left: 0;
+  }
+
+  /* Use the shared CustomerSidebar mobile header */
+  .topbar {
+    display: none !important;
+  }
+
+  .content {
+    width: 100%;
+    padding: 26px 16px 36px;
+    box-sizing: border-box;
+  }
+
+  .pageHeader {
+    margin-bottom: 22px;
+  }
+
+  .pageHeader h1 {
+    font-size: 28px;
+    letter-spacing: -1px;
+  }
+
+  .settingsLayout {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .settingsNav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .settingsNavItem {
+    min-width: 0;
+    padding: 12px 10px;
+    font-size: 11px;
+  }
+
+  .settingsPanel {
+    width: 100%;
+    min-width: 0;
+    min-height: auto;
+    padding: 18px 15px;
+  }
+
+  .panelHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .headerActions {
+    width: 100%;
+  }
+
+  .headerActions button {
+    flex: 1;
+  }
+
+  .personalFields,
+  .securityFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fullWidth {
+    grid-column: auto;
+  }
+
+  .notificationRow,
+  .securityOption {
+    gap: 12px;
+  }
+
+  .deactivateBox {
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .content {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .settingsPanel {
+    padding: 15px 12px;
+  }
+}

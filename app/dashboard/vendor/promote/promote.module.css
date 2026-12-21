@@ -1,0 +1,367 @@
+.promotePage {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 42px 42px 60px;
+  background: #f8f8f5;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.pageHeader {
+  margin-bottom: 31px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: #b08400;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  color: #17231f;
+  font-size: 32px;
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -1.3px;
+}
+
+.pageHeader p {
+  margin: 9px 0 0;
+  color: #737d79;
+  font-size: 11px;
+}
+
+/* =========================
+   NOTICE
+========================= */
+
+.notice {
+  min-height: 81px;
+  padding: 0 18px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff8d9;
+  border: 1px solid #f0df8e;
+}
+
+.noticeIcon {
+  flex-shrink: 0;
+  color: #26342e;
+  font-size: 19px;
+}
+
+.notice strong {
+  display: block;
+  color: #25332e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.notice p {
+  margin: 8px 0 0;
+  color: #4f5955;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+/* =========================
+   PLANS
+========================= */
+
+.plansGrid {
+  width: 100%;
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+}
+
+.planCard {
+  position: relative;
+  min-height: 303px;
+  padding: 0;
+  box-sizing: border-box;
+  border: 1px solid #dfe3df;
+  background: #ffffff;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  appearance: none;
+}
+
+.planCard:hover {
+  border-color: #7c9c93;
+}
+
+.planCardSelected {
+  border: 2px solid #084f42;
+}
+
+.planContent {
+  height: 100%;
+  padding: 33px 23px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.planCard h2 {
+  margin: 0;
+  color: #27332f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.price {
+  margin-top: 21px;
+  color: #17231f;
+  font-size: 25px;
+  line-height: 1;
+  font-weight: 500;
+  letter-spacing: -1px;
+}
+
+.duration {
+  margin-top: 6px;
+  color: #7d8783;
+  font-size: 7px;
+}
+
+.benefits {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #39453f;
+  font-size: 8px;
+  line-height: 1.35;
+}
+
+.check {
+  flex-shrink: 0;
+  color: #173e35;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.planButton {
+  width: 100%;
+  height: 35px;
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: #084f42;
+  color: #ffffff;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.planButtonSelected {
+  background: #084f42;
+}
+
+.recommended {
+  position: absolute;
+  top: 11px;
+  right: 11px;
+  min-width: 59px;
+  height: 19px;
+  padding: 0 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  background: #ffd929;
+  color: #574700;
+  font-size: 6px;
+  font-weight: 700;
+}
+
+/* =========================
+   CAMPAIGN DETAILS
+========================= */
+
+.campaignCard {
+  margin-top: 20px;
+  padding: 26px 25px 25px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+}
+
+.campaignCard h2 {
+  margin: 0;
+  color: #17231f;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.campaignGrid {
+  margin-top: 9px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #27332e;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.field select {
+  width: 100%;
+  height: 45px;
+  padding: 0 13px;
+  box-sizing: border-box;
+  border: 1px solid #dce1de;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #26332e;
+  font-family: inherit;
+  font-size: 9px;
+  outline: none;
+  cursor: pointer;
+}
+
+.field select:focus {
+  border-color: #71978e;
+}
+
+/* =========================
+   CAMPAIGN FOOTER
+========================= */
+
+.campaignFooter {
+  min-height: 65px;
+  margin-top: 18px;
+  padding-top: 17px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #e5e8e5;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+
+.summary div {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary span {
+  margin-bottom: 5px;
+  color: #7c8581;
+  font-size: 7px;
+}
+
+.summary strong {
+  color: #26332e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.paymentButton {
+  min-width: 172px;
+  height: 45px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 5px;
+  background: #084f42;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.paymentButton:hover {
+  background: #063f35;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+  .promotePage {
+    padding: 35px 30px 50px;
+  }
+
+  .plansGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .planCard {
+    min-height: 270px;
+  }
+}
+
+@media (max-width: 700px) {
+  .promotePage {
+    padding: 28px 20px 45px;
+  }
+
+  .pageHeader h1 {
+    font-size: 28px;
+  }
+
+  .campaignGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .campaignFooter {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .paymentButton {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .promotePage {
+    padding: 24px 16px 40px;
+  }
+
+  .notice {
+    padding: 16px;
+  }
+
+  .campaignCard {
+    padding: 20px 16px;
+  }
+
+  .summary {
+    gap: 25px;
+  }
+}

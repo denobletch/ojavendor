@@ -1,0 +1,48 @@
+.form {
+  display: grid;
+  max-width: 640px;
+  gap: 18px;
+  padding: 25px;
+  border: 1px solid var(--color-border);
+  border-radius: 13px;
+  background: #fff;
+}
+
+.form label {
+  display: grid;
+  gap: 7px;
+  color: var(--color-ink);
+  font-size: 0.88rem;
+  font-weight: 750;
+}
+
+.form input {
+  min-height: 48px;
+  padding: 0 13px;
+  border: 1px solid #d5ded8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.note {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.form button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--color-forest);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.form > a {
+  justify-self: center;
+  color: var(--color-green);
+  font-size: 0.85rem;
+  font-weight: 750;
+}

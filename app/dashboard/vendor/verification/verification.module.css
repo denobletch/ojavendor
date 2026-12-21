@@ -1,0 +1,543 @@
+.verificationPage {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 32px 38px 60px;
+  background: #f8f8f5;
+}
+
+/* =========================
+   REQUEST BANNER
+========================= */
+
+.requestBanner {
+  width: 100%;
+  min-height: 56px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edf7f3;
+  border: 1px solid #cce5dc;
+}
+
+.requestInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #18a97a;
+  box-shadow: 0 0 0 5px rgba(24, 169, 122, 0.12);
+}
+
+.requestInfo strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #17231f;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.requestInfo span:last-child {
+  display: block;
+  color: #77827e;
+  font-size: 8px;
+}
+
+.toggle {
+  width: 39px;
+  height: 21px;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 20px;
+  background: #084f42;
+}
+
+.toggle span {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.pageHeader {
+  margin-top: 25px;
+  margin-bottom: 27px;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  color: #17231f;
+  font-size: 31px;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -1.1px;
+}
+
+.pageHeader p {
+  margin: 9px 0 0;
+  color: #78827e;
+  font-size: 11px;
+}
+
+/* =========================
+   SUMMARY
+========================= */
+
+.summaryCard {
+  min-height: 107px;
+  padding: 19px 22px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  background: #e8f4ef;
+  border: 1px solid #cfe5dc;
+}
+
+.summaryIcon {
+  width: 53px;
+  height: 53px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #084f42;
+  color: #ffffff;
+  font-size: 26px;
+}
+
+.summaryContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.summaryEyebrow {
+  display: block;
+  margin-bottom: 6px;
+  color: #13856b;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.summaryContent h2 {
+  margin: 0;
+  color: #17231f;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.summaryContent p {
+  margin: 6px 0 0;
+  color: #75817c;
+  font-size: 8px;
+}
+
+/* =========================
+   PROGRESS CIRCLE
+========================= */
+
+.progressCircle {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  padding: 5px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle,
+      #e8f4ef 63%,
+      transparent 64%
+    ),
+    conic-gradient(
+      #a8d9ca 0deg,
+      #a8d9ca 241deg,
+      #d5e9e2 241deg,
+      #d5e9e2 360deg
+    );
+}
+
+.progressCircle div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.progressCircle strong {
+  color: #26332e;
+  font-size: 13px;
+}
+
+.progressCircle span {
+  margin-top: 1px;
+  color: #71807a;
+  font-size: 6px;
+}
+
+/* =========================
+   PROMOTION NOTICE
+========================= */
+
+.promotionNotice {
+  min-height: 72px;
+  margin-top: 14px;
+  padding: 0 18px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff8d9;
+  border: 1px solid #f0df8e;
+}
+
+.noticeIcon {
+  color: #25332e;
+  font-size: 18px;
+}
+
+.promotionNotice strong {
+  display: block;
+  color: #25332e;
+  font-size: 9px;
+}
+
+.promotionNotice p {
+  margin: 7px 0 0;
+  color: #5f6864;
+  font-size: 7px;
+}
+
+/* =========================
+   DOCUMENT CARD
+========================= */
+
+.documentsCard {
+  margin-top: 18px;
+  padding: 22px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e0e4e1;
+}
+
+.documentsHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.documentsHeader h2 {
+  margin: 0;
+  color: #17231f;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.documentsHeader p {
+  margin: 7px 0 0;
+  color: #818a86;
+  font-size: 8px;
+}
+
+.addButton {
+  min-width: 126px;
+  height: 41px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  border: 1px solid #6d9188;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #174b41;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.addButton span {
+  font-size: 15px;
+}
+
+.addButton:hover {
+  background: #f5faf8;
+}
+
+.fileInput {
+  display: none;
+}
+
+/* =========================
+   UPLOAD MESSAGE
+========================= */
+
+.uploadMessage {
+  min-height: 40px;
+  margin-top: 17px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #e8f6f0;
+  border: 1px solid #c6e5d9;
+  color: #08785e;
+}
+
+.uploadMessage span {
+  font-size: 14px;
+}
+
+.uploadMessage strong {
+  font-size: 8px;
+}
+
+/* =========================
+   WHAT VERIFICATION MEANS
+========================= */
+
+.meaningSection {
+  margin-top: 22px;
+}
+
+.meaningSection h2 {
+  margin: 0;
+  color: #17231f;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.meaningSection > p {
+  margin: 6px 0 0;
+  color: #727d78;
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+/* =========================
+   DOCUMENT LIST
+========================= */
+
+.documentList {
+  margin-top: 7px;
+}
+
+.documentRow {
+  min-height: 75px;
+  padding: 13px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e1e5e2;
+  background: #ffffff;
+}
+
+.documentRow + .documentRow {
+  margin-top: 8px;
+}
+
+.documentRejected {
+  border-color: #f0cbc2;
+  background: #fffaf8;
+}
+
+.documentStatusIcon {
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef6f2;
+  font-size: 14px;
+}
+
+.statusApproved {
+  color: #155e51;
+}
+
+.statusPending {
+  color: #a87a15;
+}
+
+.statusRejected {
+  color: #3d7469;
+}
+
+.documentInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.documentInfo strong {
+  display: block;
+  color: #25312d;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.documentInfo span {
+  display: block;
+  margin-top: 5px;
+  color: #7f8985;
+  font-size: 7px;
+}
+
+.documentInfo p {
+  margin: 6px 0 0;
+  color: #78827e;
+  font-size: 7px;
+}
+
+.documentActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.statusBadge {
+  min-width: 53px;
+  height: 19px;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  font-size: 6px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.badgeApproved {
+  background: #e3f3ed;
+  color: #138269;
+}
+
+.badgePending {
+  background: #fff3d8;
+  color: #a06f13;
+}
+
+.badgeRejected {
+  background: #fbe6e1;
+  color: #b44d3b;
+}
+
+.documentActions button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #bd4935;
+  font-size: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.emptyDocuments {
+  min-height: 150px;
+  margin-top: 17px;
+  border: 1px dashed #d3d9d5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyIcon {
+  margin-bottom: 9px;
+  color: #45645c;
+  font-size: 21px;
+}
+
+.emptyDocuments strong {
+  color: #26332e;
+  font-size: 9px;
+}
+
+.emptyDocuments span {
+  margin-top: 6px;
+  color: #89928e;
+  font-size: 7px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+  .verificationPage {
+    padding: 28px 24px 50px;
+  }
+
+  .summaryCard {
+    align-items: flex-start;
+  }
+
+  .progressCircle {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .verificationPage {
+    padding: 24px 16px 40px;
+  }
+
+  .documentsHeader {
+    flex-direction: column;
+  }
+
+  .addButton {
+    width: 100%;
+  }
+
+  .summaryCard {
+    flex-wrap: wrap;
+  }
+
+  .summaryContent {
+    flex-basis: calc(100% - 70px);
+  }
+
+  .progressCircle {
+    margin-left: auto;
+  }
+
+  .documentRow {
+    align-items: flex-start;
+  }
+
+  .documentActions {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}

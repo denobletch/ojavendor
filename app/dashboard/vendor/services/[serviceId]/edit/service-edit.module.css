@@ -1,0 +1,335 @@
+
+.editPage {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 30px 38px 60px;
+}
+
+.requestBanner {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edf7f3;
+  border: 1px solid #cce5dc;
+}
+
+.requestInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #18a97a;
+  box-shadow: 0 0 0 5px rgba(24, 169, 122, 0.12);
+}
+
+.requestInfo strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #17231f;
+  font-size: 10px;
+}
+
+.requestInfo span:last-child {
+  display: block;
+  color: #77827e;
+  font-size: 8px;
+}
+
+.toggle {
+  width: 39px;
+  height: 21px;
+  padding: 2px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  box-sizing: border-box;
+  border-radius: 20px;
+  background: #084f42;
+}
+
+.toggle span {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: white;
+}
+
+.pageHeader {
+  margin-top: 25px;
+  margin-bottom: 28px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  color: #17231f;
+  font-size: 29px;
+  font-weight: 500;
+  letter-spacing: -1px;
+}
+
+.pageHeader p {
+  margin: 8px 0 0;
+  color: #77817d;
+  font-size: 11px;
+}
+
+.backButton {
+  min-width: 124px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #7b9b93;
+  border-radius: 5px;
+  color: #174f45;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.formCard {
+  width: 748px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 22px;
+  box-sizing: border-box;
+  background: white;
+  border: 1px solid #e3e5e1;
+}
+
+.serviceImage {
+  width: 100%;
+  height: 202px;
+  object-fit: cover;
+  display: block;
+}
+
+.formGrid {
+  margin-top: 19px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px 14px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 7px;
+  color: #303b37;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e2e5e2;
+  border-radius: 0;
+  background: #ffffff;
+  color: #293630;
+  font-family: inherit;
+  font-size: 8px;
+  outline: none;
+}
+
+.field input,
+.field select {
+  height: 35px;
+  padding: 0 10px;
+}
+
+.field textarea {
+  height: 49px;
+  padding: 10px;
+  resize: none;
+  line-height: 1.5;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+/* =========================
+   SERVICE GALLERY
+========================= */
+
+.galleryBox {
+  margin-top: 14px;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px dashed #cfd6d2;
+}
+
+.fileInput {
+  display: none;
+}
+
+.galleryUpload {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.uploadIcon {
+  margin-bottom: 7px;
+  color: #17231f;
+  font-size: 18px;
+}
+
+.galleryUpload strong {
+  color: #17231f;
+  font-size: 8px;
+}
+
+.galleryUpload span {
+  margin-top: 6px;
+  color: #929a97;
+  font-size: 7px;
+}
+
+/* Clickable upload button */
+
+.uploadArea {
+  width: 100%;
+  height: 35px;
+  margin-top: 10px;
+  padding: 0;
+  border: 1px solid #e6e9e6;
+  border-radius: 0;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  color: #929a97;
+  font-family: inherit;
+  font-size: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.uploadArea:hover {
+  border-color: #084f42;
+  color: #084f42;
+}
+
+/* Image previews */
+
+.imageGrid {
+  width: 100%;
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.imagePreview {
+  overflow: hidden;
+  border: 1px solid #e2e5e2;
+  background: #ffffff;
+}
+
+.imagePreview img {
+  width: 100%;
+  height: 85px;
+  display: block;
+  object-fit: cover;
+}
+
+.imagePreview button {
+  width: 100%;
+  padding: 7px;
+  border: none;
+  background: #ffffff;
+  color: #c54832;
+  font-family: inherit;
+  font-size: 7px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.imagePreview button:hover {
+  color: #9f3525;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.cardFooter {
+  margin-top: 18px;
+  padding-top: 17px;
+  border-top: 1px solid #e7e9e6;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.cancelButton,
+.saveButton {
+  min-width: 88px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.cancelButton {
+  border: 1px solid #7b9b93;
+  background: white;
+  color: #174f45;
+  text-decoration: none;
+}
+
+.saveButton {
+  min-width: 108px;
+  border: none;
+  background: #084f42;
+  color: white;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+  .editPage {
+    padding: 24px;
+  }
+
+  .formCard {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .fullWidth {
+    grid-column: auto;
+  }
+
+  .imageGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,514 @@
+.detailPage {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 42px 38px 60px;
+}
+
+/* =========================
+   REQUEST BANNER
+========================= */
+
+.requestBanner {
+  width: 100%;
+  min-height: 56px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edf7f3;
+  border: 1px solid #cce5dc;
+}
+
+.requestInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #18a97a;
+  box-shadow: 0 0 0 5px rgba(24, 169, 122, 0.12);
+}
+
+.requestInfo strong {
+  display: block;
+  margin-bottom: 3px;
+  color: #17231f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.requestInfo span:last-child {
+  display: block;
+  color: #77827e;
+  font-size: 8px;
+}
+
+.toggle {
+  width: 39px;
+  height: 21px;
+  padding: 2px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  border-radius: 20px;
+  background: #084f42;
+}
+
+.toggle span {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.pageHeader {
+  margin-top: 25px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.pageHeader h1 {
+  margin: 0;
+  color: #17231f;
+  font-size: 31px;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -1.1px;
+}
+
+.pageHeader p {
+  margin: 9px 0 0;
+  color: #78827e;
+  font-size: 11px;
+}
+
+.backButton {
+  min-width: 143px;
+  height: 44px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 1px solid #7b9b93;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #174f45;
+  font-size: 9px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* =========================
+   STATUS BANNER
+========================= */
+
+.successBanner,
+.warningBanner {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 31px;
+  padding: 0 16px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.successBanner {
+  background: #edf7f3;
+  border: 1px solid #cce5dc;
+  color: #08715c;
+}
+
+.warningBanner {
+  background: #fff5e3;
+  border: 1px solid #f0dfbc;
+  color: #a36b0a;
+}
+
+.successBanner span,
+.warningBanner span {
+  font-size: 14px;
+}
+
+.successBanner strong,
+.warningBanner strong {
+  font-size: 8px;
+  font-weight: 700;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.contentGrid {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 18px;
+  align-items: start;
+}
+
+.requestCard {
+  min-width: 0;
+  padding: 28px 25px 24px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e1e5e2;
+}
+
+.statusLabel {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding: 0 8px;
+  box-sizing: border-box;
+  background: #fff1d6;
+  color: #a86b00;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.inProgressLabel {
+  background: #fff1d6;
+  color: #a86b00;
+}
+
+.completedLabel {
+  background: #e1f2ec;
+  color: #168267;
+}
+
+.requestCard h2 {
+  margin: 7px 0 0;
+  color: #17231f;
+  font-size: 19px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.description {
+  margin: 28px 0 0;
+  color: #707c77;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 22px 0;
+  background: #e5e8e5;
+}
+
+.requestDetails {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 60px;
+  row-gap: 22px;
+}
+
+.detailItem span {
+  display: block;
+  margin-bottom: 7px;
+  color: #8b9491;
+  font-size: 7px;
+}
+
+.detailItem strong {
+  display: block;
+  color: #26332e;
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.attachments h3 {
+  margin: 0 0 13px;
+  color: #17231f;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.attachmentList {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.attachmentList img {
+  width: 86px;
+  height: 74px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #e2e5e2;
+}
+
+.photoCount {
+  width: 90px;
+  height: 74px;
+  box-sizing: border-box;
+  border: 1px dashed #cfd6d2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.photoCount span {
+  color: #26332e;
+  font-size: 17px;
+}
+
+.photoCount small {
+  color: #53605b;
+  font-size: 7px;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.actionRow {
+  margin-top: 18px;
+  padding-top: 17px;
+  border-top: 1px solid #e6e9e6;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.rejectButton,
+.acceptButton {
+  min-width: 130px;
+  height: 44px;
+  padding: 0 17px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.rejectButton {
+  border: 1px solid #7b9b93;
+  background: #ffffff;
+  color: #174f45;
+}
+
+.acceptButton {
+  min-width: 135px;
+  border: 1px solid #084f42;
+  background: #084f42;
+  color: #ffffff;
+}
+
+/* =========================
+   RIGHT COLUMN
+========================= */
+
+.rightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.customerCard {
+  min-height: 286px;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e1e5e2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.customerAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #084f42;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.customerCard h3 {
+  margin: 8px 0 0;
+  color: #26332e;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.customerCard p {
+  margin: 7px 0 0;
+  color: #7c8582;
+  font-size: 8px;
+}
+
+.customerCard > strong {
+  margin-top: 20px;
+  color: #26332e;
+  font-size: 9px;
+}
+
+.messageButton,
+.callButton {
+  width: 100%;
+  height: 44px;
+  margin-top: 23px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.messageButton {
+  border: 1px solid #7b9b93;
+  background: #ffffff;
+  color: #174f45;
+}
+
+.callButton {
+  margin-top: 8px;
+  border: 1px solid #084f42;
+  background: #084f42;
+  color: #ffffff;
+}
+
+.statusCard {
+  min-height: 138px;
+  padding: 24px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e1e5e2;
+}
+
+.statusCard h3 {
+  margin: 0;
+  color: #26332e;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.statusCard p {
+  margin: 8px 0 13px;
+  color: #7c8582;
+  font-size: 8px;
+  line-height: 1.45;
+}
+
+.sideStatus {
+  min-height: 20px;
+  padding: 0 8px;
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  background: #fff1d6;
+  color: #a86b00;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.sideInProgress {
+  background: #fff1d6;
+  color: #a86b00;
+}
+
+.sideCompleted {
+  background: #e1f2ec;
+  color: #168267;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1050px) {
+  .contentGrid {
+    grid-template-columns: minmax(0, 1fr) 250px;
+  }
+
+  .requestDetails {
+    column-gap: 30px;
+  }
+}
+
+@media (max-width: 850px) {
+  .detailPage {
+    padding: 28px 24px 50px;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .rightColumn {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .detailPage {
+    padding: 24px 16px 40px;
+  }
+
+  .pageHeader {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .pageHeader h1 {
+    font-size: 27px;
+  }
+
+  .backButton {
+    width: 100%;
+  }
+
+  .requestDetails {
+    grid-template-columns: 1fr;
+  }
+
+  .rightColumn {
+    grid-template-columns: 1fr;
+  }
+
+  .actionRow {
+    flex-direction: column;
+  }
+
+  .rejectButton,
+  .acceptButton {
+    width: 100%;
+  }
+}
+.rejectButton:disabled,
+.acceptButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

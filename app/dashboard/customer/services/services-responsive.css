@@ -1,0 +1,252 @@
+
+/* =========================================
+   FIND SERVICES - RESPONSIVE STYLES
+   Desktop design remains unchanged.
+========================================= */
+
+/* TABLET */
+@media (min-width: 751px) and (max-width: 1024px) {
+  main:has(input[placeholder*="Try"]) > div:has(> header) {
+    margin-left: 250px !important;
+  }
+
+  main:has(input[placeholder*="Try"]) > div > section {
+    padding-left: 26px !important;
+    padding-right: 26px !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3) {
+    grid-template-columns: 190px minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 750px) {
+  main:has(input[placeholder*="Try"]) {
+    width: 100% !important;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  /* Main page wrapper */
+  main:has(input[placeholder*="Try"]) > div {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: calc(100vh - 64px);
+    margin: 0 !important;
+  }
+
+  /* Keep mobile navigation visible */
+  main:has(input[placeholder*="Try"]) > .customerMobileBar {
+    display: flex !important;
+  }
+
+  /* Hide desktop topbar */
+  main:has(input[placeholder*="Try"]) > div > header {
+    display: none !important;
+  }
+
+  /* Page content */
+  main:has(input[placeholder*="Try"]) > div > section {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: auto !important;
+    margin: 0 !important;
+    padding: 24px 16px 40px !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+
+  /* Heading */
+  main:has(input[placeholder*="Try"]) > div > section > div:first-child {
+    display: block !important;
+    margin-bottom: 22px !important;
+  }
+
+  main:has(input[placeholder*="Try"]) > div > section > div:first-child h1 {
+    font-size: 25px !important;
+    line-height: 1.3 !important;
+  }
+
+  /* Search bar */
+  main:has(input[placeholder*="Try"]) > div > section > div:nth-child(2) {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 8px !important;
+    padding: 10px !important;
+    margin-bottom: 22px !important;
+    box-sizing: border-box !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(2) > div {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 0 10px !important;
+    border-left: 0 !important;
+    border-top: 1px solid #dfe3df;
+    box-sizing: border-box !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(2) > div:first-child {
+    border-top: 0 !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(2) input {
+    width: 100% !important;
+    min-width: 0 !important;
+    font-size: 12px !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(2) > button {
+    width: 100% !important;
+    height: 44px !important;
+    margin: 0 !important;
+  }
+
+  /* Results layout */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3) {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 20px !important;
+  }
+
+  /* Filters */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3) > aside {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Results column */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3) > div {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  /* Results heading */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3) > div > div:first-child {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+  }
+
+  /* Provider cards */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3)
+    > div > div:nth-child(2) > div {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: auto !important;
+    gap: 12px !important;
+    padding: 14px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Provider image */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3)
+    > div > div:nth-child(2) > div > a:first-child {
+    display: flex !important;
+    width: 100% !important;
+    height: 180px !important;
+    flex-shrink: 0 !important;
+  }
+
+  /* Provider information */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3)
+    > div > div:nth-child(2) > div > div:nth-child(2) {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Provider actions */
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3)
+    > div > div:nth-child(2) > div > div:nth-child(3) {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: 100% !important;
+    gap: 10px !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3)
+    > div > div:nth-child(2) > div > div:nth-child(3) > a {
+    flex: 1 !important;
+    max-width: 160px !important;
+  }
+
+  /* Prevent overflow */
+  main:has(input[placeholder*="Try"]) input,
+  main:has(input[placeholder*="Try"]) select,
+  main:has(input[placeholder*="Try"]) button {
+    max-width: 100%;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+main:has(input[placeholder*="Try"]) > div:has(> header) > section  {
+    padding-left: 13px !important;
+    padding-right: 13px !important;
+  }
+
+  main:has(input[placeholder*="Try"]) > div > section > div:first-child h1 {
+    font-size: 23px !important;
+  }
+
+  main:has(input[placeholder*="Try"])
+    > div > section > div:nth-child(3)
+    > div > div:nth-child(2) > div > a:first-child {
+    height: 165px !important;
+  }
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  main:has(input[placeholder*="Try"]) * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+@media (max-width: 750px) {
+  main:has(input[placeholder*="Try"]) > .customerMobileBar {
+    position: sticky !important;
+    top: 0 !important;
+    align-self: flex-start !important;
+    width: 100% !important;
+    height: 64px !important;
+    min-height: 64px !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+    z-index: 40 !important;
+  }
+}

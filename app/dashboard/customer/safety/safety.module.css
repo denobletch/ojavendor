@@ -1,0 +1,645 @@
+.page {
+  min-height: 100vh;
+  background: #f8f9f5;
+  color: #17352d;
+  font-family: Arial, sans-serif;
+}
+
+.main {
+  margin-left: 250px;
+  min-height: 100vh;
+}
+
+/* =========================================================
+   TOP BAR
+========================================================= */
+
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 250px;
+  right: 0;
+  height: 70px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e8e3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 36px;
+  box-sizing: border-box;
+  z-index: 50;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #999;
+  font-size: 13px;
+}
+
+.searchIcon {
+  font-size: 20px;
+  line-height: 1;
+  color: #444;
+}
+
+.topbarRight {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.supportButton {
+  border: 0;
+  background: transparent;
+  color: #17352d;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.topAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #075646;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.content {
+  padding: 112px 54px 60px;
+  box-sizing: border-box;
+}
+
+.heading {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  color: #a69d62;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  margin-bottom: 8px;
+}
+
+.heading h1,
+.detailHeader h1,
+.successPage h1 {
+  margin: 0;
+  color: #17352d;
+  font-size: 34px;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -1.5px;
+}
+
+.heading p,
+.detailHeader p {
+  margin: 10px 0 0;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   HOME ACTION CARDS
+========================================================= */
+
+.actionGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.actionCard {
+  min-height: 210px;
+  padding: 23px 22px;
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.actionCard:hover {
+  border-color: #b8cbc3;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(23, 53, 45, 0.05);
+}
+
+.actionCard:focus-visible,
+.rulesButton:focus-visible,
+.primaryButton:focus-visible,
+.secondaryButton:focus-visible,
+.backButton:focus-visible,
+.supportButton:focus-visible {
+  outline: 2px solid #075646;
+  outline-offset: 2px;
+}
+
+.cardIcon {
+  width: 38px;
+  height: 38px;
+  background: #eef5f1;
+  color: #17483d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 26px;
+}
+
+.cardBody h2 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #17352d;
+}
+
+.cardBody p {
+  margin: 8px 0 0;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.55;
+  max-width: 230px;
+}
+
+.cardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 22px;
+  color: #17352d;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.cardLink span {
+  font-size: 15px;
+  line-height: 1;
+}
+
+/* =========================================================
+   REVIEW RULES
+========================================================= */
+
+.rulesCard {
+  margin-top: 22px;
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  padding: 26px;
+}
+
+.rulesCard h2 {
+  margin: 0;
+  color: #17352d;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.rulesCard p {
+  margin: 12px 0 16px;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.rulesButton {
+  border: 1px solid #17483d;
+  background: #ffffff;
+  color: #17483d;
+  padding: 12px 18px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================================================
+   DETAIL PAGES
+========================================================= */
+
+.detailPage {
+  max-width: 1040px;
+}
+
+.backButton {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin-bottom: 26px;
+  color: #17352d;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.detailHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.detailIcon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  background: #eef5f1;
+  color: #17483d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+/* =========================================================
+   FORMS
+========================================================= */
+
+.formPage {
+  max-width: 760px;
+}
+
+.formCard {
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  padding: 30px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 21px;
+}
+
+.formGroup label {
+  margin-bottom: 8px;
+  color: #17352d;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d8ddd8;
+  background: #ffffff;
+  color: #17352d;
+  padding: 12px 13px;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+  border-color: #075646;
+  box-shadow: 0 0 0 2px rgba(7, 86, 70, 0.08);
+}
+
+.formGroup textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+  color: #aaa;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.primaryButton,
+.secondaryButton {
+  border-radius: 0;
+  padding: 12px 19px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.primaryButton {
+  border: 1px solid #075646;
+  background: #075646;
+  color: #ffffff;
+}
+
+.secondaryButton {
+  border: 1px solid #cfd6d1;
+  background: #ffffff;
+  color: #17352d;
+}
+
+/* =========================================================
+   SAFETY INFORMATION
+========================================================= */
+
+.infoPage {
+  max-width: 1040px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.infoCard {
+  display: flex;
+  gap: 18px;
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  padding: 24px;
+}
+
+.infoNumber {
+  color: #a69d62;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.infoCard h2 {
+  margin: 0;
+  color: #17352d;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.infoCard p {
+  margin: 8px 0 0;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   MARKETPLACE RULES
+========================================================= */
+
+.rulesPage {
+  max-width: 900px;
+}
+
+.rulesList {
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  margin-bottom: 20px;
+}
+
+.ruleRow {
+  display: flex;
+  gap: 25px;
+  padding: 22px 25px;
+  border-bottom: 1px solid #ecefeb;
+}
+
+.ruleRow:last-child {
+  border-bottom: 0;
+}
+
+.ruleRow > span {
+  width: 28px;
+  flex-shrink: 0;
+  color: #a69d62;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.ruleRow h2 {
+  margin: 0;
+  color: #17352d;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.ruleRow p {
+  margin: 7px 0 0;
+  color: #777;
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+/* =========================================================
+   SUCCESS
+========================================================= */
+
+.successPage {
+  max-width: 650px;
+  background: #ffffff;
+  border: 1px solid #dfe3df;
+  padding: 45px;
+}
+
+.successIcon {
+  width: 52px;
+  height: 52px;
+  background: #e8f1ed;
+  color: #075646;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+.successPage h1 {
+  margin-top: 5px;
+}
+
+.successPage p {
+  max-width: 520px;
+  margin: 12px 0 26px;
+  color: #777;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.successActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.secondaryLink {
+  border: 1px solid #cfd6d1;
+  color: #17352d;
+  background: #ffffff;
+  padding: 12px 19px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1100px) {
+  .actionGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .page {
+    width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+
+  .main {
+    width: 100%;
+    min-width: 0;
+    margin-left: 0;
+  }
+
+  /* Use the shared CustomerSidebar mobile header */
+  .topbar {
+    display: none !important;
+  }
+
+  /* Reduce the large gap below the mobile navigation */
+  .content {
+    width: 100%;
+    padding: 28px 16px 40px;
+    box-sizing: border-box;
+  }
+
+  .heading {
+    margin-bottom: 24px;
+  }
+
+  .heading h1,
+  .detailHeader h1,
+  .successPage h1 {
+    font-size: 27px;
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+  }
+
+  .heading p,
+  .detailHeader p {
+    font-size: 13px;
+  }
+
+  .actionGrid,
+  .infoGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .actionCard {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .cardIcon {
+    margin-bottom: 17px;
+  }
+
+  .cardLink {
+    margin-top: 16px;
+  }
+
+  .rulesCard {
+    margin-top: 18px;
+    padding: 20px;
+  }
+
+  .detailPage,
+  .formPage,
+  .infoPage,
+  .rulesPage {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .detailHeader {
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+
+  .detailIcon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .formCard {
+    padding: 20px 16px;
+  }
+
+  .formActions {
+    flex-wrap: wrap;
+  }
+
+  .formActions button {
+    flex: 1;
+  }
+
+  .infoCard {
+    padding: 19px;
+    gap: 14px;
+  }
+
+  .ruleRow {
+    gap: 15px;
+    padding: 19px 16px;
+  }
+
+  .successPage {
+    width: 100%;
+    padding: 25px 20px;
+    box-sizing: border-box;
+  }
+
+  .successActions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .successActions button,
+  .successActions a {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .content {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .heading h1,
+  .detailHeader h1,
+  .successPage h1 {
+    font-size: 25px;
+  }
+}

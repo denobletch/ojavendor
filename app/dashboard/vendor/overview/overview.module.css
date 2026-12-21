@@ -1,0 +1,961 @@
+
+/* =========================
+   OVERVIEW PAGE
+========================= */
+
+.overviewPage {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 32px 38px 60px;
+}
+
+/* =========================
+   REQUEST BANNER
+========================= */
+
+.requestBanner {
+  min-height: 50px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #edf7f3;
+  border: 1px solid #d2e8df;
+  box-sizing: border-box;
+}
+
+.requestInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.statusDot {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9f1e7;
+}
+
+.statusDot span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #1bb47a;
+}
+
+.requestInfo strong {
+  display: block;
+  font-size: 10px;
+}
+
+.requestInfo p {
+  margin: 3px 0 0;
+  color: #75817d;
+  font-size: 8px;
+}
+
+/* =========================
+   TOGGLE
+========================= */
+
+.toggle {
+  width: 38px;
+  height: 20px;
+  padding: 2px;
+  border: 0;
+  border-radius: 20px;
+  background: #aab4b0;
+  cursor: pointer;
+}
+
+.toggle span {
+  width: 16px;
+  height: 16px;
+  display: block;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.toggleOn {
+  background: #084f42;
+}
+
+.toggleOn span {
+  transform: translateX(18px);
+}
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.pageHeading {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.pageHeading h1 {
+  margin: 0;
+  color: #12221e;
+  font-size: 28px;
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: -1.2px;
+}
+
+.pageHeading p {
+  margin: 8px 0 0;
+  color: #77827e;
+  font-size: 11px;
+}
+
+.addService {
+  min-width: 110px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 5px;
+  background: #084f42;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   PROFILE STATUS
+========================= */
+
+.profileStatus {
+  min-height: 116px;
+  margin-top: 28px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #084f42;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: #ffd83d;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.profileStatusText h2 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.profileStatusText p {
+  margin: 6px 0 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 9px;
+}
+
+.profileStrength {
+  min-width: 110px;
+  padding-left: 25px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+  box-sizing: border-box;
+}
+
+.profileStrength strong {
+  display: block;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.profileStrength span {
+  display: block;
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 8px;
+}
+
+/* =========================
+   AVAILABILITY
+========================= */
+
+.availability {
+  min-height: 65px;
+  margin-top: 12px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border: 1px solid #e4e8e5;
+  box-sizing: border-box;
+}
+
+.availabilityInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.availableDot {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dff3eb;
+}
+
+.availableDot span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #1bb47a;
+}
+
+.availabilityInfo strong {
+  font-size: 9px;
+}
+
+.availabilityInfo span {
+  margin-left: 3px;
+  color: #7b8581;
+  font-size: 8px;
+}
+
+.inactiveButton {
+  min-width: 100px;
+  height: 34px;
+  border: 1px solid #9eaaa6;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #23423b;
+  font-size: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.statsGrid {
+  margin-top: 20px;
+  display: grid;
+grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.statCard {
+  min-height: 75px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #ffffff;
+  border: 1px solid #e6e9e6;
+  box-sizing: border-box;
+}
+
+.statIcon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf5f2;
+  color: #16594c;
+  font-size: 17px;
+}
+
+.statCard strong {
+  display: block;
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+.statCard span {
+  display: block;
+  margin-top: 5px;
+  color: #7b8581;
+  font-size: 8px;
+}
+
+/* =========================
+   LOWER DASHBOARD
+========================= */
+
+.dashboardGrid {
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 255px;
+  gap: 22px;
+}
+
+.sectionHeader {
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.sectionHeader button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #4d5b56;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+/* =========================
+   SERVICE REQUESTS
+========================= */
+
+.requestsCard {
+  margin-top: 10px;
+  background: #ffffff;
+  border: 1px solid #e4e8e5;
+}
+
+.requestRow {
+  min-height: 64px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e8ebe9;
+  box-sizing: border-box;
+}
+
+.requestRow:last-child {
+  border-bottom: 0;
+}
+
+.requestAvatar {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  margin-right: 10px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #084f42;
+  color: #ffffff;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.requestDetails {
+  min-width: 0;
+  flex: 1;
+}
+
+.requestDetails strong {
+  display: block;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.requestDetails span {
+  display: block;
+  margin-top: 4px;
+  color: #7d8783;
+  font-size: 7px;
+}
+
+.newBadge {
+  margin-right: 10px;
+  padding: 4px 7px;
+  background: #fff1d7;
+  color: #9a6b00;
+  font-size: 6px;
+  font-weight: 700;
+}
+
+.viewDetails {
+  width: 101px;
+  height: 34px;
+  flex-shrink: 0;
+  border: 1px solid #9baca6;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #23443c;
+  font-size: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   REQUIRED ACTIONS
+========================= */
+
+.actionCard {
+  min-height: 91px;
+  margin-top: 10px;
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #e4e8e5;
+  box-sizing: border-box;
+}
+
+.actionIcon {
+  width: 20px;
+  flex-shrink: 0;
+  color: #c49a00;
+  font-size: 17px;
+}
+
+.actionCard strong {
+  display: block;
+  font-size: 9px;
+}
+
+.actionCard p {
+  margin: 8px 0;
+  color: #7b8581;
+  font-size: 7px;
+  line-height: 1.4;
+}
+
+.actionCard button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #243f38;
+  font-size: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================
+   PROMOTION
+========================= */
+
+.promotionCard {
+  min-height: 136px;
+  margin-top: 10px;
+  padding: 22px 18px;
+  background: #ffdc35;
+  box-sizing: border-box;
+}
+
+.promotionCard > span {
+  display: block;
+  margin-bottom: 15px;
+  color: #264239;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.promotionCard h3 {
+  max-width: 190px;
+  margin: 0;
+  color: #15231f;
+  font-size: 16px;
+  line-height: 1.15;
+  font-weight: 500;
+}
+
+.promotionCard button {
+  margin-top: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1d3029;
+  font-size: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* Tablet and smaller desktop */
+@media (max-width: 1200px) {
+  .overviewPage {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboardGrid {
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 18px;
+  }
+
+  .requestRow {
+    gap: 8px;
+  }
+
+  .requestDetails {
+    min-width: 0;
+  }
+
+  .viewDetails {
+    width: 85px;
+  }
+}
+
+/* Smaller tablet */
+@media (max-width: 1000px) {
+  .overviewPage {
+    padding: 28px 24px 45px;
+  }
+
+  .dashboardGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .dashboardGrid > section,
+  .dashboardGrid > aside {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .profileStatus {
+    gap: 20px;
+  }
+
+  .requestDetails span {
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+  }
+}
+
+/* Mobile */
+@media (max-width: 750px) {
+  .overviewPage {
+    width: 100%;
+    padding: 22px 20px 40px;
+    box-sizing: border-box;
+  }
+
+  .requestBanner {
+    gap: 12px;
+    padding: 10px 12px;
+  }
+
+  .requestInfo {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .requestInfo strong {
+    font-size: 10px;
+  }
+
+  .requestInfo p {
+    font-size: 8px;
+    line-height: 1.5;
+  }
+
+  .toggle {
+    flex-shrink: 0;
+  }
+
+  .pageHeading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .pageHeading > div {
+    min-width: 0;
+  }
+
+  .pageHeading h1 {
+    font-size: 25px;
+    line-height: 1.2;
+  }
+
+  .pageHeading p {
+    line-height: 1.5;
+  }
+
+  .profileStatus {
+    min-height: auto;
+    padding: 22px;
+    gap: 20px;
+  }
+
+  .profileStatusText {
+    min-width: 0;
+  }
+
+  .profileStatusText h2 {
+    font-size: 19px;
+    line-height: 1.35;
+  }
+
+  .profileStatusText p {
+    line-height: 1.5;
+  }
+
+  .availability {
+    min-height: auto;
+    padding: 14px;
+    gap: 12px;
+  }
+
+  .availabilityInfo {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .availabilityInfo > div:last-child {
+    min-width: 0;
+  }
+
+  .availabilityInfo strong,
+  .availabilityInfo span {
+    display: block;
+    margin-left: 0;
+    line-height: 1.5;
+  }
+
+  .inactiveButton {
+    flex-shrink: 0;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .statCard {
+    min-width: 0;
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .statCard strong {
+    font-size: 19px;
+  }
+
+  .statCard span {
+    line-height: 1.4;
+  }
+
+  .dashboardGrid {
+    margin-top: 35px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .sectionHeader {
+    gap: 10px;
+  }
+
+  .sectionHeader h2 {
+    font-size: 15px;
+  }
+
+  .requestRow {
+    min-width: 0;
+    padding: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .requestAvatar {
+    margin-right: 0;
+  }
+
+  .requestDetails {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .requestDetails strong {
+    font-size: 9px;
+  }
+
+  .requestDetails span {
+    font-size: 8px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  .newBadge {
+    flex-shrink: 0;
+    margin-right: 0;
+  }
+
+  .viewDetails {
+    width: 85px;
+    flex-shrink: 0;
+  }
+
+  .actionCard {
+    padding: 15px;
+  }
+
+  .actionCard > div:last-child {
+    min-width: 0;
+  }
+
+  .actionCard p {
+    font-size: 8px;
+  }
+
+  .actionCard button {
+    font-size: 8px;
+  }
+
+  .promotionCard {
+    width: 100%;
+  }
+}
+
+/* Small phones */
+@media (max-width: 500px) {
+  .overviewPage {
+    padding: 18px 15px 32px;
+  }
+
+  .requestBanner {
+    align-items: center;
+    padding: 10px;
+  }
+
+  .statusDot {
+    width: 25px;
+    height: 25px;
+  }
+
+  .requestInfo {
+    gap: 8px;
+  }
+
+  .requestInfo strong {
+    font-size: 9px;
+  }
+
+  .requestInfo p {
+    font-size: 7px;
+  }
+
+  .pageHeading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .pageHeading h1 {
+    font-size: 23px;
+  }
+
+  .addService {
+    width: 100%;
+  }
+
+  .profileStatus {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .profileStatusText h2 {
+    font-size: 18px;
+  }
+
+  .profileStrength {
+    width: 100%;
+    min-width: 0;
+    padding: 15px 0 0;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .availability {
+    flex-wrap: wrap;
+  }
+
+  .availabilityInfo {
+    flex-basis: 100%;
+  }
+
+  .inactiveButton {
+    width: 100%;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .statCard {
+    min-height: 72px;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .statIcon {
+    width: 29px;
+    height: 29px;
+    font-size: 15px;
+  }
+
+  .statCard strong {
+    font-size: 17px;
+  }
+
+  .statCard span {
+    font-size: 7px;
+  }
+
+  .requestRow {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .requestAvatar {
+    grid-row: 1 / 3;
+    width: 34px;
+    height: 34px;
+  }
+
+  .requestDetails {
+    grid-column: 2;
+  }
+
+  .newBadge {
+    display: none;
+  }
+
+  .viewDetails {
+    grid-column: 2;
+    width: fit-content;
+    height: 30px;
+    padding: 0 12px;
+  }
+
+  .promotionCard {
+    padding: 18px;
+  }
+
+  .promotionCard h3 {
+    font-size: 17px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+  .overviewPage {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .availabilityInfo span {
+    font-size: 7px;
+  }
+}
+/* =====================================
+   SERVICE REQUESTS - EMPTY STATE
+===================================== */
+
+.emptyRequests {
+  width: 100%;
+  min-height: 220px;
+  box-sizing: border-box;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e8eee9;
+  border-radius: 12px;
+}
+
+.emptyRequestsIcon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #edf5ef;
+  color: #176b45;
+}
+
+.emptyRequests h3 {
+  margin: 0;
+  font-size: 16px !important;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #26352d;
+}
+
+.emptyRequests p {
+  max-width: 340px;
+  margin: 7px 0 0;
+  font-size: 13px !important;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #7b857e;
+}
+
+@media (max-width: 600px) {
+  .emptyRequests {
+    min-height: 200px;
+    padding: 24px 16px;
+  }
+
+  .emptyRequests p {
+    max-width: 280px;
+  }
+}
+
+
+.emptyRequests h3 {
+  font-size: 16px !important;
+  margin: 0 !important;
+}
+
+.emptyRequests p {
+  font-size: 13px !important;
+  max-width: 340px !important;
+  margin: 8px 0 0 !important;
+}

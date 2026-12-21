@@ -1,0 +1,386 @@
+/* =========================
+   AUTH PAGE
+========================= */
+
+.authPage {
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 42% 58%;
+  background: #fdfcf8;
+}
+
+
+/* =========================
+   LEFT PANEL
+========================= */
+
+.leftPanel {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #0b4035;
+  color: #ffffff;
+}
+
+.leftContent {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  padding: 48px 54px 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.brandMark {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b4035;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.leftMessage {
+  margin-top: 108px;
+  max-width: 410px;
+}
+
+.eyebrow {
+  margin: 0 0 27px;
+  color: #f3d52f;
+  font-size: 10px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.leftMessage h1 {
+  margin: 0;
+  max-width: 410px;
+  font-size: clamp(48px, 4.2vw, 62px);
+  line-height: 0.96;
+  letter-spacing: -2.8px;
+  font-weight: 400;
+}
+
+.description {
+  margin: 27px 0 0;
+  max-width: 390px;
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 16px;
+  line-height: 1.62;
+}
+
+.bottomText {
+  margin-top: auto;
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.decorativeCircle {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  right: -140px;
+  bottom: -80px;
+  border-radius: 50%;
+  background: rgba(40, 105, 91, 0.48);
+}
+
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.rightPanel {
+  min-height: 100vh;
+  background: #fdfcf8;
+  color: #172823;
+}
+
+.authContainer {
+  width: min(100%, 680px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 38px 54px 50px;
+}
+
+.backHome {
+  display: inline-flex;
+  align-items: center;
+  color: #172823;
+  font-size: 13px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.formArea {
+  width: min(100%, 430px);
+  margin: 27px auto 0;
+}
+
+.authIcon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #0b4035;
+  color: #f3d52f;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.formArea h2 {
+  margin: 0;
+  text-align: center;
+  color: #172823;
+  font-size: 34px;
+  line-height: 1.1;
+  letter-spacing: -1.2px;
+  font-weight: 500;
+}
+
+.subtitle {
+  margin: 12px 0 35px;
+  text-align: center;
+  color: #747d79;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  margin-bottom: 9px;
+  color: #172823;
+  font-size: 12px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.field input {
+  width: 100%;
+  height: 46px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  border: 1px solid #d9ddd9;
+  border-radius: 4px;
+  outline: none;
+  background: #ffffff;
+  color: #172823;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+.field input::placeholder {
+  color: #929996;
+}
+
+.field input:focus {
+  border-color: #0b4035;
+}
+
+.signInButton {
+  width: 100%;
+  height: 45px;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  border: 0;
+  border-radius: 4px;
+  background: #0b4035;
+  color: #ffffff;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.signInButton:hover {
+  background: #09382e;
+}
+
+.arrow {
+  font-size: 17px;
+  line-height: 1;
+}
+
+.forgotPassword {
+  display: inline-block;
+  margin-top: 17px;
+  color: #0b4035;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 30px 0 24px;
+  background: #dedfdb;
+}
+
+.createAccount {
+  margin: 0;
+  text-align: center;
+  color: #858d89;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.createAccount a {
+  margin-left: 4px;
+  color: #0b4035;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .authPage {
+    grid-template-columns: 1fr;
+  }
+
+  .leftPanel {
+    display: none;
+  }
+
+  .rightPanel {
+    min-height: 100vh;
+  }
+
+  .authContainer {
+    padding: 30px 28px 40px;
+  }
+
+  .formArea {
+    margin-top: 70px;
+  }
+}
+
+@media (max-width: 500px) {
+  .authContainer {
+    padding: 24px 20px 35px;
+  }
+
+  .formArea {
+    width: 100%;
+    margin-top: 55px;
+  }
+
+  .formArea h2 {
+    font-size: 30px;
+  }
+
+  .subtitle {
+    margin-bottom: 30px;
+  }
+}
+/* =========================
+   ACCOUNT TYPE SELECTION
+========================= */
+
+.accountOptions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accountOption {
+  width: 100%;
+  min-height: 88px;
+  box-sizing: border-box;
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  border: 1px solid #dedfdb;
+  background: #ffffff;
+  color: #172823;
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.accountOption:hover {
+  border-color: #0b4035;
+}
+
+.optionIcon {
+  width: 20px;
+  flex: 0 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #172823;
+  font-size: 21px;
+}
+
+.optionContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.optionContent strong {
+  color: #172823;
+  font-size: 15px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.optionContent span {
+  color: #747d79;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.optionArrow {
+  color: #172823;
+  font-size: 21px;
+  line-height: 1;
+}
+/* =========================
+   CUSTOMER SIGNUP
+========================= */
+
+.customerSignup {
+  width: 100%;
+}

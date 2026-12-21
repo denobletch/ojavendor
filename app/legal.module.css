@@ -1,0 +1,217 @@
+
+.page {
+  min-height: 100vh;
+  background: #f8f7f1;
+  color: #193b30;
+  font-family: inherit;
+}
+
+.header {
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #123c2f;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.logoMark {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: #f5c542;
+  color: #123c2f;
+  font-weight: 900;
+}
+
+.backLink {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.backLink:hover,
+.footer a:hover {
+  color: #f5c542;
+}
+
+.hero {
+  padding: 76px 8% 65px;
+  background: #123c2f;
+  color: #fff;
+}
+
+.eyebrow {
+  color: #f5c542;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  margin: 20px 0 14px;
+  max-width: 850px;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.hero > p {
+  max-width: 650px;
+  color: #e1e9e3;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.updated {
+  display: inline-block;
+  margin-top: 20px;
+  color: #f5c542;
+  font-size: 13px;
+}
+
+.content {
+  width: min(900px, 86%);
+  margin: 0 auto;
+  padding: 55px 0 85px;
+}
+
+.notice {
+  padding: 22px 25px;
+  margin-bottom: 42px;
+  border-left: 4px solid #e8b72f;
+  border-radius: 8px;
+  background: #fff3cb;
+  color: #405b4d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.content article h2 {
+  margin: 39px 0 12px;
+  color: #173e31;
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+.content article h2:first-child {
+  margin-top: 0;
+}
+
+.content article p,
+.content article li {
+  color: #5e6c64;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.content article p {
+  margin: 0 0 14px;
+}
+
+.content article ul {
+  padding-left: 23px;
+  margin: 12px 0 20px;
+}
+
+.content article li {
+  padding-left: 5px;
+  margin-bottom: 9px;
+}
+
+.content article strong {
+  color: #284b3b;
+}
+
+.legalNote {
+  margin-top: 45px;
+  padding: 20px;
+  border: 1px solid #e8dfc6;
+  border-radius: 10px;
+  background: #fff;
+  color: #69756e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer {
+  min-height: 90px;
+  padding: 25px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #102f26;
+  color: #d6e0d9;
+  font-size: 13px;
+}
+
+.footer div {
+  display: flex;
+  gap: 25px;
+}
+
+.footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .header {
+    height: 70px;
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  .hero {
+    padding: 55px 6% 48px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero > p {
+    font-size: 15px;
+  }
+
+  .content {
+    width: 88%;
+    padding: 38px 0 55px;
+  }
+
+  .content article h2 {
+    font-size: 19px;
+  }
+
+  .content article p,
+  .content article li {
+    font-size: 14px;
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 28px 6%;
+  }
+
+  .footer div {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+}
